@@ -63,4 +63,4 @@ For the written report, keep one main setting fixed and optionally include a sma
 
 ## AI Use Statement
 
-AI assistance(ChatGPT) was used to help refine the experimental code structure, interpret the generated results and improve the written explanation.
+I used AI assistance(ChatGPT) to help refine the writing, support LaTeX formatting and debug code.
